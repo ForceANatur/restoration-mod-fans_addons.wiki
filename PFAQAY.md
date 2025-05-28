@@ -50,7 +50,7 @@ However, this texture glitch existed even before the fork was made public. As I 
 
 ![image](https://github.com/user-attachments/assets/ff8559ba-8246-4acd-93b5-36bbe36dee04)
 
-Thankfully, you can use a mod that is a [ZEAL Force port](https://modworkshop.net/mod/41711) from Streamlined Heisting. Just make sure you turn off the ZEAL Medic option.
+Thankfully, you can use this [texture port](https://modworkshop.net/mod/41711) from Streamlined Heisting for the ZEALs. Just make sure you turn off the ZEAL Medic option.
 
 Every other option I tried always results the textures being messed up or the game crashing from trying to delete files from a redesign mod. Because the `dev-epicness` merge happened, I'm locked out of 60% of the game's maps. And because I didn't want to be left with broken textures whenever I play on my fork, the 2nd branch which is a back-port commit before the merge was made.
 
