@@ -3,8 +3,8 @@ There's a really big answer in the bottom so buckle up for some words.
 ## Q: Where do put this?
 A: In the mods folder. Make sure both the addons and Restoration Mod itself are not in the same folder.
 
-Y: Crashes the game. I think the game is trying to load the same assets twice which I don't think it can do.
-## Q: Who's is this HeavyGunner?
+Y: Crashes the game. I think the game is trying to hook the same code twice which I don't think it can do.
+## Q: Who's HeavyGunner?
 A: I had thoughts of making an April Fools captain since we have HHHTDFH that represents Halloween, why not have a captain that represents April Fools? You can visit this off-site wiki page [here](https://the-official-gayday-resmed.fandom.com/wiki/Heavy_Gunner) to get his basic lore.
 
 Y: Reading the code and asking for help made me feel confident enough to make another unit.
