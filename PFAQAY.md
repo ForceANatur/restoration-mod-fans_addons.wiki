@@ -23,6 +23,11 @@ A: Honestly, I have no clue.
 
 There is footage of units turning into air from [this video](https://youtu.be/Tx2xr7eYgng?t=285) at 4:48. I could ask the devs but I don't think they're willing to take the time out of their lives to help some nobody with a fork less stable than the normal dev branch.
 
+## Q: Why are the units getting crusty when I stay in a heist long enough?
+A: Hell if I know, but it's probably the game running out of memory.
+
+Y: 32bit limitations. We all hate 32bit payday.
+
 ## Q: What's the point of the branch `fanscout-predev-epicness`?
 A: Because the actual `dev` branch of this fork is in a really bad state at the moment. Also because of an issue that me and a few other have encountered.
 
@@ -52,6 +57,8 @@ However, this texture glitch existed even before the fork was made public. As I 
 
 Thankfully, you can use this [texture port](https://modworkshop.net/mod/41711) from Streamlined Heisting for the ZEALs. Just make sure you turn off the ZEAL Medic option.
 
-Every other option I tried always results the textures being messed up or the game crashing from trying to delete files from a redesign mod. Because the `dev-epicness` merge happened, I'm locked out of 60% of the game's maps. And because I didn't want to be left with broken textures whenever I play on my fork, the 2nd branch which is a back-port commit before the merge was made.
+Every other option I tried always results the textures being messed up or the game crashing from trying to delete files from a redesign mod. And because I didn't want to be left with broken textures whenever I play on my fork, the 2nd branch which is a back-port commit before the merge was made.
+
+There was a recent change to normal dev branch that made most of the non America heists playable again except for the zombies.
 
 ### TL;DR: Look at the pics.
