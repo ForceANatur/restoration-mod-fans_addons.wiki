@@ -31,8 +31,17 @@ Y: 32bit limitations. We all hate 32bit payday.
 ## Q: Why is Undercover/Boiling Point crashing?
 A: I don't know how to make it not. Gold, Dev, and crashlog don't give me any hints about it on why.
 
+## Q: Why is the game stuck on 99% loading when I attempt to enter another heist?
+A: Hell if I know.
+
 ## Q: What's the point of the branch `fanscout-predev-epicness`?
-A: Because the actual `dev` branch of this fork is in a really bad state at the moment. Also because of an issue that me and a few other have encountered.
+A: Mainly for a more stable version of the fork. This was forked before the new models we're added so and it came with a boatload of problems. The only major problems to deal with for now are:
+
+* Cloakers hard crashing the entire lobby when they kick the host (Not sure when this is fixed, when it does I'll remove this)
+* Zombie heists being broken (WHICH CRUEL TRANCE RESIDES REEEEEE)
+* Something something contours
+* NYPD and LAPD, Normal to Very Hard
+* Big Oil D2
 
 Y: (Buckle up and get your reaction images ready, because I ordered a yappachino for your eyes)
 
@@ -40,7 +49,7 @@ Due to the limitation of Payday 2's executable being 32bit, it can only hold a m
 
 To get around most of the limitations, the devs programmed to mod's package system to override the vanilla texture instead of making a new one with a different name. It's to ensure the mod can load the necessary assets without bloating the memory addresses.
 
-This normally wouldn't be an issue since most vanilla units never spawn anyways. Unfortunately, on the 23 of May, Kasane Teto (bva_winters) posted this image in the `#dev-branch` channel of the Restoration Mod Discord.
+This normally wouldn't be an issue since most vanilla units never spawn anyways. Unfortunately, on the 23 of May, Kasane Teto posted this image in the `#dev-branch` channel of the Restoration Mod Discord.
 
 ![image](https://github.com/user-attachments/assets/c173d1a4-0a54-41e4-8a70-117498950a8a)
 
